@@ -5,3 +5,5 @@ Welcome to the drawing-chat-app wiki!
 * express
 * p5.js
 * gulp
+
+<img src="https://raw.githubusercontent.com/wiki/t-shiratori/drawing-chat-app/img/capture.jpg" width="500">
